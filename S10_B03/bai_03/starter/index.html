@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
+    <!-- Header: Logo, menu và công cụ mua hàng -->
     <header class="site-header">
       <a class="logo" href="index.html">Ô Mưa Phùn</a>
       <nav class="main-nav">
@@ -21,32 +22,21 @@
         </ul>
       </nav>
       <div class="shop-tools">
-        <!--
-        GET: Gửi dữ liệu qua URL, có thể lưu và chia sẻ đường dẫn.
-        POST: Gửi dữ liệu trong phần thân của HTTP request.
-        -->
-      <div class="shop-tools">
+        <!-- GET dùng để gửi từ khóa tìm kiếm qua URL; POST thường dùng để gửi dữ liệu đặt hàng hoặc biểu mẫu. -->
         <form class="search-form" action="/tim-kiem" method="get">
           <label for="tu_khoa">Tìm</label>
-          <input
-            type="text"
-            id="tu_khoa"
-            name="tu_khoa"
-            required
-            placeholder="Ô gấp, áo mưa"
-          >
+          <input type="text" id="tu_khoa" name="tu_khoa" required placeholder="Ô gấp, áo mưa">
           <button type="submit">Tìm</button>
         </form>
-        <a class="cart-link" href="https://example.com/gio-hang">
-          Giỏ hàng (2)
-        </a>
+        <a class="cart-link" href="https://example.com/gio-hang">Giỏ hàng (2)</a>
       </div>
     </header>
+    <!-- Nội dung chính -->
     <main>
       <h1>Đồ đi mưa cho sinh viên, giao tới ký túc xá</h1>
       <p>Đặt trước 16 giờ, nhận trong ngày ở các ký túc xá quanh trường. Miễn phí giao cho đơn từ 150.000 đồng.</p>
       <section id="san-pham">
-        <h2>Sản phẩm nổi bật</h2> 
+        <h2>Sản phẩm nổi bật</h2>
         <div class="product-grid">
           <article class="product-card">
             <img src="images/o-gap-may-xam.png" alt="Ô gấp ba khúc màu xám, tán xòe ra như một đám mây" width="480" height="360">
@@ -99,6 +89,7 @@
         </div>
       </section>
     </main>
+    <!-- Footer: Thông tin cửa hàng -->
     <footer class="site-footer">
       <div class="footer-columns">
         <section class="footer-col" id="gioi-thieu">
