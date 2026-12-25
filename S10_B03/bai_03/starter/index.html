@@ -20,16 +20,25 @@
           <li><a href="#lien-he">Liên hệ</a></li>
         </ul>
       </nav>
-        <div class="shop-tools">
-        <!--GET: Dữ liệu tìm kiếm được gửi qua URL, có thể lưu và chia sẻ.
-        POST: Dữ liệu được gửi trong phần thân của HTTP request.-->
+      <div class="shop-tools">
+        <!--
+        GET: Gửi dữ liệu qua URL, có thể lưu và chia sẻ đường dẫn.
+        POST: Gửi dữ liệu trong phần thân của HTTP request.
+        -->
+      <div class="shop-tools">
         <form class="search-form" action="/tim-kiem" method="get">
           <label for="tu_khoa">Tìm</label>
-          <input type="text" id="tu_khoa" name="tu_khoa" required placeholder="Ô gấp,áo mưa">
+          <input
+            type="text"
+            id="tu_khoa"
+            name="tu_khoa"
+            required
+            placeholder="Ô gấp, áo mưa"
+          >
           <button type="submit">Tìm</button>
         </form>
         <a class="cart-link" href="https://example.com/gio-hang">
-        Giỏ hàng (2)
+          Giỏ hàng (2)
         </a>
       </div>
     </header>
